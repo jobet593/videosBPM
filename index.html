@@ -158,9 +158,6 @@
     gap: 80px;
   }
   .slide {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 0;
     border-radius: 16px;
     overflow: hidden;
     border: 1px solid rgba(255,255,255,0.07);
@@ -202,14 +199,17 @@
     white-space: nowrap;
     flex-shrink: 0;
   }
+  /* Shorts = portrait 9:16, capped width so it doesn't stretch */
   .slide-media {
-    position: relative;
     background: #000;
-    aspect-ratio: 16/9;
+    display: flex;
+    justify-content: center;
+    padding: 0;
   }
   .slide-media iframe {
     width: 100%;
-    height: 100%;
+    max-width: 420px;
+    aspect-ratio: 9/16;
     border: none;
     display: block;
   }
@@ -221,7 +221,6 @@
     border-top: 1px solid rgba(255,255,255,0.06);
   }
 
-  /* FOOTER */
   footer {
     text-align: center;
     padding: 40px 20px;
@@ -238,6 +237,7 @@
     .slide-header { padding: 20px 20px 16px; gap: 8px; }
     .slide-footer { display: none; }
     .slide-desc { padding: 16px 20px 22px; }
+    .slide-media iframe { max-width: 100%; }
   }
 </style>
 </head>
@@ -274,7 +274,7 @@
       <span class="slide-footer">Block Party Machala &nbsp;|&nbsp; 2026</span>
     </div>
     <div class="slide-media">
-      <iframe src="https://drive.google.com/file/d/16Uk_0SpBschyV3JdcuTtjE32uYxPAHZi/preview" allow="autoplay" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/oZjajmc7F0w?rel=0&modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
     <div class="slide-desc">La idea es grabarlo en las afueras de la ciudad, en carretera, como para transmitir que al evento viene gente de otros lados.</div>
   </div>
@@ -286,7 +286,7 @@
       <span class="slide-footer">Block Party Machala &nbsp;|&nbsp; 2026</span>
     </div>
     <div class="slide-media">
-      <iframe src="https://drive.google.com/file/d/1CikY9PvIHSqp48uFyjpP1FATgPRrtVhk/preview" allow="autoplay" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/A3Ri1X3dUwM?rel=0&modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
     
   </div>
@@ -298,7 +298,7 @@
       <span class="slide-footer">Block Party Machala &nbsp;|&nbsp; 2026</span>
     </div>
     <div class="slide-media">
-      <iframe src="https://drive.google.com/file/d/1EgvMk-6Odwy3atRdRax6mZAansR61P5F/preview" allow="autoplay" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/eYNYdbBfV60?rel=0&modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
     
   </div>
@@ -310,7 +310,7 @@
       <span class="slide-footer">Block Party Machala &nbsp;|&nbsp; 2026</span>
     </div>
     <div class="slide-media">
-      <iframe src="https://drive.google.com/file/d/1PX58BcoJUPh5qGy9FvWWyLOR5fnN4AIW/preview" allow="autoplay" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/Vw0ScMn33A0?rel=0&modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
     
   </div>
@@ -322,7 +322,7 @@
       <span class="slide-footer">Block Party Machala &nbsp;|&nbsp; 2026</span>
     </div>
     <div class="slide-media">
-      <iframe src="https://drive.google.com/file/d/1V2l-I_3fJR6fVhVvccQa64fbG3buOdyD/preview" allow="autoplay" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/GXuAujhDcHU?rel=0&modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
     <div class="slide-desc">Estos videos funcionan en Instagram porque la gente deja presionado la pantalla para que se reproduzcan en velocidad 2x. En vez del joint, la persona que se acerca a la cámara estaría sosteniendo una pulsera del backstage, un sino, o un celular en cuya pantalla se muestre la página de compra de buenplan.</div>
   </div>
@@ -334,7 +334,7 @@
       <span class="slide-footer">Block Party Machala &nbsp;|&nbsp; 2026</span>
     </div>
     <div class="slide-media">
-      <iframe src="https://drive.google.com/file/d/1hjckLtvezznAArut8RPvwVkEb_dWD1n7/preview" allow="autoplay" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/4_OmGEmqjlQ?rel=0&modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
     
   </div>
@@ -346,7 +346,7 @@
       <span class="slide-footer">Block Party Machala &nbsp;|&nbsp; 2026</span>
     </div>
     <div class="slide-media">
-      <iframe src="https://drive.google.com/file/d/1hjckLtvezznAArut8RPvwVkEb_dWD1n7/preview" allow="autoplay" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/4_OmGEmqjlQ?rel=0&modestbranding=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
     
   </div>
